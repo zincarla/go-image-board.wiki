@@ -9,5 +9,5 @@ gib -thumbsonly
 
 Renames all posts and corrects the names in the database. Use if changing naming convention of files.
 ```
-gib -thumbsonly
+gib -renameonly
 ```
